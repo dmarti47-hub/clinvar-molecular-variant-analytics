@@ -1,0 +1,11 @@
+ReviewStatus,variant_count
+"criteria provided, single submitter",6525375
+"criteria provided, multiple submitters, no conflicts",1324094
+-,490980
+"criteria provided, conflicting classifications",327060
+no assertion criteria provided,257290
+reviewed by expert panel,43822
+no classification provided,14804
+no classification for the single variant,1407
+no classifications from unflagged records,266
+practice guideline,116

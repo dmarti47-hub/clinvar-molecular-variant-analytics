@@ -1,0 +1,6 @@
+clinical_significance_bucket,variant_count
+VUS,4675010
+Benign/Likely Benign,2738453
+Pathogenic/Likely Pathogenic,727127
+Other,516461
+Conflicting,328163
